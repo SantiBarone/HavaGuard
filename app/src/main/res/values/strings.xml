@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TimeGuard</string>
+    <string name="notification_channel_monitor_name">Monitoreo de uso</string>
+    <string name="notification_channel_monitor_desc">Mantiene activo el control de tiempo diario de aplicaciones.</string>
+    <string name="notification_channel_penalty_name">Penalización sonora</string>
+    <string name="notification_channel_penalty_desc">Avisa cuando una aplicación supera su límite diario.</string>
+</resources>
